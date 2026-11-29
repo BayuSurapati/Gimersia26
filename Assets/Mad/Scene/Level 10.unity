@@ -628,7 +628,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2391916991402109362, guid: 41736c6833eaaab4285f1ef3f666d6ca, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.22
+      value: -1.49
       objectReference: {fileID: 0}
     - target: {fileID: 2391916991402109362, guid: 41736c6833eaaab4285f1ef3f666d6ca, type: 3}
       propertyPath: m_LocalPosition.z
@@ -773,6 +773,7 @@ MonoBehaviour:
   - {fileID: 174695265}
   - {fileID: 586801372}
   cameraFollow: {fileID: 0}
+  switchUI: {fileID: 0}
   nextAction: {fileID: 9189518975407608452, guid: bcb685e9cb99ea544b99de5cc94b4f22, type: 3}
   prevAction: {fileID: 4078029566104904438, guid: bcb685e9cb99ea544b99de5cc94b4f22, type: 3}
   select1Action: {fileID: 0}
@@ -1313,6 +1314,7 @@ MonoBehaviour:
   openRotation: {x: 0, y: 0, z: 90}
   rotationPivot: {fileID: 0}
   rotateSpeed: 90
+  disableColliderWhenClosed: 1
   startOpen: 0
 --- !u!61 &1664369782
 BoxCollider2D:

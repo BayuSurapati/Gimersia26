@@ -70,6 +70,7 @@ public class LevelManager : MonoBehaviour
         }
         Instance = this;
         Time.timeScale = 1f;
+        AudioManager.Instance.StopBGM();
     }
 
     void OnDestroy()

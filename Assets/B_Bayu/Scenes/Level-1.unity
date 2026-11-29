@@ -743,6 +743,91 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!1001 &764215892
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5371265092190264, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: m_Name
+      value: AudioManager
+      objectReference: {fileID: 0}
+    - target: {fileID: 684282363293831032, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: sfxList.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 684282363293831032, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: sfxList.Array.data[0].id
+      value: walking
+      objectReference: {fileID: 0}
+    - target: {fileID: 684282363293831032, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: sfxList.Array.data[1].id
+      value: jump
+      objectReference: {fileID: 0}
+    - target: {fileID: 684282363293831032, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: sfxList.Array.data[0].clip
+      value: 
+      objectReference: {fileID: 8300000, guid: 1d99cf66d6af4a6458fb03487ff3b4a7, type: 3}
+    - target: {fileID: 684282363293831032, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: sfxList.Array.data[1].clip
+      value: 
+      objectReference: {fileID: 8300000, guid: 9fceea1c97451b741b1a133124c2214e, type: 3}
+    - target: {fileID: 684282363293831032, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: sfxList.Array.data[0].volume
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 684282363293831032, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: sfxList.Array.data[1].volume
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8128790383285877290, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 11.30084
+      objectReference: {fileID: 0}
+    - target: {fileID: 8128790383285877290, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.07649
+      objectReference: {fileID: 0}
+    - target: {fileID: 8128790383285877290, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8128790383285877290, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8128790383285877290, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8128790383285877290, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8128790383285877290, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8128790383285877290, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8128790383285877290, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8128790383285877290, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6d43e2d75e070e241a983b483c29e0e4, type: 3}
 --- !u!1001 &812148249
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1615,3 +1700,4 @@ SceneRoots:
   - {fileID: 721549438}
   - {fileID: 1921914238231778357}
   - {fileID: 600051477}
+  - {fileID: 764215892}

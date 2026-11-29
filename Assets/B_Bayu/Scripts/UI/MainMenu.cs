@@ -103,6 +103,8 @@ public class MainMenuKomoGos : MonoBehaviour
     void Start()
     {
         if (playOnStart) PlayIntro();
+
+        AudioManager.Instance.PlayBGM("menu");
     }
 
     void OnDestroy()

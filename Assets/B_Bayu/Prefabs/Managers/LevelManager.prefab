@@ -44,22 +44,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fba107b26f09f164495ca2b618da49a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelManager
+  disableOnEnd: []
+  stopOnEnd: []
   failDelay: 0.8
   slowMotionScale: 0.5
-  disableOnFail:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  stopOnFail:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
   autoRestart: 1
   autoRestartDelay: 0.4
-  mainMenuSceneName: MainMenu
+  completeDelay: 1.2
+  autoLoadNext: 1
+  mainMenuSceneName: Main Menu
   onFailed:
     m_PersistentCalls:
       m_Calls: []
   onFailSequenceDone:
+    m_PersistentCalls:
+      m_Calls: []
+  onCompleted:
+    m_PersistentCalls:
+      m_Calls: []
+  onCompleteSequenceDone:
     m_PersistentCalls:
       m_Calls: []

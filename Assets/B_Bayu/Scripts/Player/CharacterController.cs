@@ -92,13 +92,20 @@ public class CharacterController : MonoBehaviour
                 ? move.ReadValue<Vector2>().x
                 : move.ReadValue<float>();
             inputX = Mathf.Clamp(inputX, -1f, 1f);
+
+            
         }
 
         if (jumpAction != null && jumpAction.action.WasPressedThisFrame())
+        {
             lastJumpPressedTime = Time.time;
+            AudioManager.Instance.PlaySFX("jump");
+        }
+            
 
         if (Mathf.Abs(inputX) > 0.1f)
         {
+            //AudioManager.Instance.PlaySFX("walking");
             FacingDirection = inputX > 0f ? 1 : -1;
             if (spriteRenderer) spriteRenderer.flipX = FacingDirection < 0;
         }
