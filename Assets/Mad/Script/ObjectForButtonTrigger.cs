@@ -35,6 +35,9 @@ public class OpenableObject : MonoBehaviour
     [SerializeField] private Transform rotationPivot;
     [Tooltip("Kecepatan putar (derajat/detik).")]
     [SerializeField] private float rotateSpeed = 90f;
+    [ShowIf(nameof(mode), OpenMode.Rotate)]
+    [Tooltip("Matikan semua collider saat objek tertutup penuh, nyalakan kembali saat terbuka.")]
+    [SerializeField] private bool disableColliderWhenClosed = true;
 
     [Header("Status awal")]
     [SerializeField] private bool startOpen = false;
@@ -42,6 +45,9 @@ public class OpenableObject : MonoBehaviour
     public bool IsOpen { get; private set; }
 
     private Rigidbody2D rb;
+    private Collider2D[] colliders2D;
+    private Collider[] colliders3D;
+    private bool colliderState = true;
     private Vector3 closedPos;
     private Quaternion closedRot;
     private Vector3 worldOffset;
@@ -53,6 +59,8 @@ public class OpenableObject : MonoBehaviour
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+        colliders2D = GetComponentsInChildren<Collider2D>(true);
+        colliders3D = GetComponentsInChildren<Collider>(true);
 
         // Pose di scene dianggap pose "tertutup"
         closedPos = transform.position;
@@ -114,6 +122,23 @@ public class OpenableObject : MonoBehaviour
         {
             transform.SetPositionAndRotation(pos, rot);
         }
+
+        bool wantCollider = mode != OpenMode.Rotate || !disableColliderWhenClosed || t > 0.001f;
+        SetColliders(wantCollider);
+    }
+
+    private void SetColliders(bool enabled)
+    {
+        if (colliderState == enabled) return;
+        colliderState = enabled;
+
+        if (colliders2D != null)
+            foreach (Collider2D c in colliders2D)
+                if (c != null) c.enabled = enabled;
+
+        if (colliders3D != null)
+            foreach (Collider c in colliders3D)
+                if (c != null) c.enabled = enabled;
     }
 
     private static float MaxAbs(Vector3 v)

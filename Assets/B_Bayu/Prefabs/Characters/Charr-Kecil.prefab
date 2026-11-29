@@ -185,7 +185,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9495e0931ffeae541a9a0d848960e091, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BounceProfile
-  bounceMultiplier: 1.5
+  initialBounceVelocity: 9
+  growthPerBounce: 1.5
+  maxBounceVelocity: 16
   chainEnabled: 1
   landThreshold: 0.1
 --- !u!114 &2445510634122504111
