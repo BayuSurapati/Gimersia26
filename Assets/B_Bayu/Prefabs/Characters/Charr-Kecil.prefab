@@ -184,7 +184,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BounceProfile
   initialBounceVelocity: 9
   growthPerBounce: 1.5
-  maxBounceVelocity: 24
+  maxBounceVelocity: 16
   chainEnabled: 1
   landThreshold: 0.1
 --- !u!60 &998014439650925160

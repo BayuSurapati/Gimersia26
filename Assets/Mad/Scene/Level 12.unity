@@ -1693,6 +1693,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 4294967295
   maxGroundAngle: 50
+  maxStackAngle: 75
   sideInset: 0.1
 --- !u!50 &862532141
 Rigidbody2D:
@@ -2679,7 +2680,7 @@ Camera:
   m_GameObject: {fileID: 1396723507}
   m_Enabled: 1
   serializedVersion: 2
-  m_ClearFlags: 1
+  m_ClearFlags: 2
   m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
@@ -2705,7 +2706,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 7
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -3167,6 +3168,7 @@ MonoBehaviour:
   openRotation: {x: 0, y: 0, z: -90}
   rotationPivot: {fileID: 2027646556}
   rotateSpeed: 90
+  disableColliderWhenClosed: 1
   startOpen: 0
 --- !u!60 &2027646554
 PolygonCollider2D:

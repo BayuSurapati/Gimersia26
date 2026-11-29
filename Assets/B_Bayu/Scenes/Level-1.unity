@@ -210,11 +210,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &213368486 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5056556827200198394, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
-  m_PrefabInstance: {fileID: 812148249}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &345920441
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -280,11 +275,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e06a9e98ae514d849a2c0235b43dfe2e, type: 3}
---- !u!1 &470599858 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5056556827200198394, guid: ed49b1657fb52d544884bb94df6bc366, type: 3}
-  m_PrefabInstance: {fileID: 1263649737}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &546181617
 GameObject:
   m_ObjectHideFlags: 0
@@ -672,18 +662,6 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2265438290140959124, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.3
-      objectReference: {fileID: 0}
-    - target: {fileID: 2265438290140959124, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.3
-      objectReference: {fileID: 0}
-    - target: {fileID: 2265438290140959124, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.3
-      objectReference: {fileID: 0}
-    - target: {fileID: 2265438290140959124, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
       propertyPath: m_LocalPosition.x
       value: -7.6499996
       objectReference: {fileID: 0}
@@ -723,320 +701,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2376046843438840493, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
-      propertyPath: m_SpriteTilingProperty.oldSize.x
-      value: 4.21
-      objectReference: {fileID: 0}
-    - target: {fileID: 2376046843438840493, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
-      propertyPath: m_SpriteTilingProperty.oldSize.y
-      value: 4.75
-      objectReference: {fileID: 0}
     - target: {fileID: 5056556827200198394, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
       propertyPath: m_Name
       value: Charr-Sedang
       objectReference: {fileID: 0}
-    - target: {fileID: 7286568434367701757, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
-      propertyPath: m_Size.x
-      value: 4.83
-      objectReference: {fileID: 0}
-    - target: {fileID: 7286568434367701757, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
-      propertyPath: m_Size.y
-      value: 4.69
-      objectReference: {fileID: 0}
-    - target: {fileID: 7286568434367701757, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 523844683030640136, guid: 615879abdc35f14468befed6d9bfc8e8, type: 3}
-    - target: {fileID: 7286568434367701757, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
-      propertyPath: m_WasSpriteAssigned
-      value: 1
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 2376046843438840493, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5056556827200198394, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 812148259}
-    - targetCorrespondingSourceObject: {fileID: 5056556827200198394, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 812148258}
-    - targetCorrespondingSourceObject: {fileID: 5056556827200198394, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 812148260}
-    - targetCorrespondingSourceObject: {fileID: 5056556827200198394, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 812148262}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
 --- !u!114 &812148250 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3000938213214038533, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
   m_PrefabInstance: {fileID: 812148249}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 213368486}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6789a5cf394439145ae591ed73f77ff4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterController
---- !u!212 &812148255 stripped
-SpriteRenderer:
-  m_CorrespondingSourceObject: {fileID: 7286568434367701757, guid: 1352d1293c8cada4aabf81dd8ca3525a, type: 3}
-  m_PrefabInstance: {fileID: 812148249}
-  m_PrefabAsset: {fileID: 0}
---- !u!60 &812148258
-PolygonCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 213368486}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 4.21, y: 4.75}
-    newSize: {x: 4.83, y: 4.69}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Points:
-    m_Paths:
-    - - {x: -0.195, y: -2.225}
-      - {x: -0.235, y: -2.155}
-      - {x: -0.36499998, y: -2.055}
-      - {x: -0.475, y: -1.9649999}
-      - {x: -0.275, y: -1.915}
-      - {x: -0.065, y: -1.8149999}
-      - {x: 0.035, y: -1.745}
-      - {x: 0.125, y: -1.7249999}
-      - {x: 0.39499998, y: -1.635}
-      - {x: 0.645, y: -1.555}
-      - {x: 0.79499996, y: -1.5949999}
-      - {x: 0.875, y: -1.905}
-      - {x: 1.015, y: -2.075}
-      - {x: 1.0649999, y: -2.085}
-      - {x: 1.225, y: -2.085}
-      - {x: 1.505, y: -2.0049999}
-      - {x: 1.5749999, y: -1.9649999}
-      - {x: 1.5749999, y: -1.915}
-      - {x: 1.735, y: -1.8449999}
-      - {x: 1.775, y: -1.7249999}
-      - {x: 1.7249999, y: -1.645}
-      - {x: 1.645, y: -1.615}
-      - {x: 1.515, y: -1.605}
-      - {x: 1.425, y: -1.615}
-      - {x: 1.4449999, y: -1.545}
-      - {x: 1.495, y: -1.385}
-      - {x: 1.505, y: -1.2049999}
-      - {x: 1.495, y: -1.165}
-      - {x: 1.415, y: -1.055}
-      - {x: 1.305, y: -0.98499995}
-      - {x: 1.1949999, y: -0.92499995}
-      - {x: 1.175, y: -0.815}
-      - {x: 1.235, y: -0.655}
-      - {x: 1.245, y: -0.445}
-      - {x: 1.275, y: -0.36499998}
-      - {x: 1.475, y: -0.445}
-      - {x: 1.5749999, y: -0.515}
-      - {x: 1.655, y: -0.555}
-      - {x: 1.6949999, y: -0.445}
-      - {x: 1.785, y: -0.48499998}
-      - {x: 1.795, y: -0.445}
-      - {x: 1.795, y: -0.355}
-      - {x: 1.885, y: -0.305}
-      - {x: 1.875, y: -0.185}
-      - {x: 1.8349999, y: -0.114999995}
-      - {x: 1.655, y: 0.065}
-      - {x: 1.525, y: 0.125}
-      - {x: 1.295, y: 0.125}
-      - {x: 1.115, y: 0.21499999}
-      - {x: 0.91499996, y: 0.405}
-      - {x: 0.945, y: 0.635}
-      - {x: 1.045, y: 0.73499995}
-      - {x: 1.165, y: 0.78499997}
-      - {x: 1.4549999, y: 0.815}
-      - {x: 1.5949999, y: 0.815}
-      - {x: 1.645, y: 0.825}
-      - {x: 1.745, y: 0.865}
-      - {x: 1.8149999, y: 0.91499996}
-      - {x: 2.055, y: 1.135}
-      - {x: 2.105, y: 1.285}
-      - {x: 2.105, y: 1.515}
-      - {x: 2.075, y: 1.5649999}
-      - {x: 2.0149999, y: 1.635}
-      - {x: 1.865, y: 1.745}
-      - {x: 1.735, y: 1.805}
-      - {x: 1.7049999, y: 1.905}
-      - {x: 1.605, y: 2.125}
-      - {x: 1.475, y: 2.235}
-      - {x: 1.365, y: 2.235}
-      - {x: 1.185, y: 2.165}
-      - {x: 0.85499996, y: 2.325}
-      - {x: 0.655, y: 2.375}
-      - {x: 0.265, y: 2.375}
-      - {x: 0.21499999, y: 2.365}
-      - {x: -0.024999999, y: 2.225}
-      - {x: -0.155, y: 2.085}
-      - {x: -0.235, y: 1.925}
-      - {x: -0.295, y: 1.745}
-      - {x: -0.325, y: 1.5849999}
-      - {x: -0.325, y: 1.305}
-      - {x: -0.285, y: 1.175}
-      - {x: -0.125, y: 0.85499996}
-      - {x: -0.065, y: 0.705}
-      - {x: -0.325, y: 0.565}
-      - {x: -0.565, y: 0.415}
-      - {x: -0.695, y: 0.315}
-      - {x: -0.73499995, y: 0.265}
-      - {x: -0.765, y: 0.21499999}
-      - {x: -0.775, y: 0.13499999}
-      - {x: -0.695, y: -0.015}
-      - {x: -0.59499997, y: -0.114999995}
-      - {x: -0.385, y: -0.465}
-      - {x: -0.49499997, y: -0.565}
-      - {x: -0.66499996, y: -0.645}
-      - {x: -0.84499997, y: -0.645}
-      - {x: -0.98499995, y: -0.615}
-      - {x: -1.135, y: -0.525}
-      - {x: -1.295, y: -0.36499998}
-      - {x: -1.375, y: -0.235}
-      - {x: -1.425, y: -0.16499999}
-      - {x: -1.505, y: 0.024999999}
-      - {x: -1.535, y: 0.125}
-      - {x: -1.535, y: 0.295}
-      - {x: -1.4649999, y: 0.60499996}
-      - {x: -1.4449999, y: 0.715}
-      - {x: -1.4449999, y: 0.865}
-      - {x: -1.4649999, y: 0.945}
-      - {x: -1.535, y: 1.095}
-      - {x: -1.635, y: 1.2149999}
-      - {x: -1.785, y: 1.365}
-      - {x: -1.9449999, y: 1.485}
-      - {x: -1.995, y: 1.495}
-      - {x: -2.0149999, y: 1.4649999}
-      - {x: -1.9549999, y: 1.045}
-      - {x: -1.925, y: 0.755}
-      - {x: -1.925, y: 0.465}
-      - {x: -1.9749999, y: 0.255}
-      - {x: -2.0349998, y: 0.044999998}
-      - {x: -2.085, y: -0.13499999}
-      - {x: -2.105, y: -0.225}
-      - {x: -2.105, y: -0.655}
-      - {x: -2.075, y: -0.78499997}
-      - {x: -1.915, y: -1.0649999}
-      - {x: -1.625, y: -1.375}
-      - {x: -1.495, y: -1.4549999}
-      - {x: -1.3249999, y: -1.545}
-      - {x: -0.995, y: -1.645}
-      - {x: -0.92499995, y: -1.665}
-      - {x: -1.0749999, y: -1.735}
-      - {x: -1.115, y: -1.775}
-      - {x: -1.105, y: -1.9649999}
-      - {x: -1.0849999, y: -2.055}
-      - {x: -0.85499996, y: -2.2549999}
-      - {x: -0.745, y: -2.305}
-      - {x: -0.625, y: -2.375}
-      - {x: -0.525, y: -2.375}
-      - {x: -0.48499998, y: -2.325}
-      - {x: -0.295, y: -2.325}
-      - {x: -0.21499999, y: -2.2849998}
-    - - {x: -0.105, y: 0.074999996}
-      - {x: -0.065, y: 0.125}
-      - {x: -0.085, y: 0.114999995}
-      - {x: -0.095, y: 0.085}
-      - {x: -0.095, y: 0.055}
-      - {x: -0.095, y: 0.065}
-  m_UseDelaunayMesh: 1
---- !u!95 &812148259
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 213368486}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: bb202206aff355b469e41639c412d9c4, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
---- !u!114 &812148260
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 213368486}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 950700719facd4646816a16646cc1881, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpritePolygonSync
-  spriteRenderer: {fileID: 812148255}
-  shapeScale: 1
-  debugCurrentSprite: 
---- !u!114 &812148262
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 213368486}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1dc6ea3f21d4963469b04ce9850f93be, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CharacterAnimator
-  animator: {fileID: 812148259}
-  idleState: CharSedang-Idle
-  walkState: CharSedang-Walk
-  jumpState: CharSedang-Jump
-  landState: CharSedang-Fall
-  pushState: CharSedang-Push
-  landDuration: 0.2
-  minAirTimeForLand: 0.15
-  walkInputThreshold: 0.1
-  jumpUpSpeed: 1.5
-  debugState: 
 --- !u!1001 &1033367339
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1434,42 +1118,19 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5056556827200198394, guid: ed49b1657fb52d544884bb94df6bc366, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1263649749}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ed49b1657fb52d544884bb94df6bc366, type: 3}
 --- !u!114 &1263649738 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3000938213214038533, guid: ed49b1657fb52d544884bb94df6bc366, type: 3}
   m_PrefabInstance: {fileID: 1263649737}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 470599858}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6789a5cf394439145ae591ed73f77ff4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterController
---- !u!212 &1263649743 stripped
-SpriteRenderer:
-  m_CorrespondingSourceObject: {fileID: 7286568434367701757, guid: ed49b1657fb52d544884bb94df6bc366, type: 3}
-  m_PrefabInstance: {fileID: 1263649737}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1263649749
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 470599858}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 950700719facd4646816a16646cc1881, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpritePolygonSync
-  spriteRenderer: {fileID: 1263649743}
-  shapeScale: 1
-  debugCurrentSprite: 
 --- !u!1 &1404852223
 GameObject:
   m_ObjectHideFlags: 0
