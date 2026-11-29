@@ -2,16 +2,15 @@ using UnityEngine;
 
 /// <summary>
 /// Memutar animasi karakter secara otomatis berdasarkan apa yang sedang terjadi:
-/// Idle, Walk, Jump (di udara), Land (sesaat setelah mendarat), Push (mendorong
-/// kotak / kayu).
+/// Idle, Walk, Jump (di udara), dan Land (sesaat setelah mendarat).
 ///
 /// Script ini memanggil state Animator langsung lewat nama, jadi di Animator
 /// Controller TIDAK perlu membuat transition atau parameter apa pun.
-/// Cukup buat 5 state yang namanya sama dengan kolom "Nama state" di bawah.
+/// Cukup buat 4 state yang namanya sama dengan kolom "Nama state" di bawah.
 ///
-/// Pasang di objek yang sama dengan CharacterController.
+/// Pasang di objek yang sama dengan Character.
 /// </summary>
-[RequireComponent(typeof(CharacterAnimator), typeof(WeightBody))]
+[RequireComponent(typeof(CharacterController), typeof(WeightBody))]
 public class CharacterAnimator : MonoBehaviour
 {
     [Tooltip("Kosongkan: otomatis dicari di objek ini atau anak-anaknya")]
@@ -22,7 +21,6 @@ public class CharacterAnimator : MonoBehaviour
     [SerializeField] string walkState = "Walk";
     [SerializeField] string jumpState = "Jump";
     [SerializeField] string landState = "Land";
-    [SerializeField] string pushState = "Push";
 
     [Header("Pengaturan")]
     [Tooltip("Lama animasi Land diputar (detik). Samakan dengan panjang clip Land")]
@@ -37,7 +35,7 @@ public class CharacterAnimator : MonoBehaviour
     [Header("Debug (lihat saat Play)")]
     [SerializeField] string debugState;
 
-    CharacterController character;
+    CharacterController sheep;
     WeightBody weight;
     Rigidbody2D body;
 
@@ -45,11 +43,9 @@ public class CharacterAnimator : MonoBehaviour
     float airTime;
     float landUntil = -1f;
 
-    static readonly ContactPoint2D[] contacts = new ContactPoint2D[8];
-
     void Awake()
     {
-        character = GetComponent<CharacterController>();
+        sheep = GetComponent<CharacterController>();
         weight = GetComponent<WeightBody>();
         body = GetComponent<Rigidbody2D>();
         if (animator == null) animator = GetComponentInChildren<Animator>();
@@ -79,9 +75,8 @@ public class CharacterAnimator : MonoBehaviour
         // Urutan prioritas animasi
         string next;
         if (!grounded) next = jumpState;
-        else if (IsPushing()) next = pushState;
         else if (Time.time < landUntil) next = landState;
-        else if (Mathf.Abs(character.MoveInput) > walkInputThreshold) next = walkState;
+        else if (Mathf.Abs(sheep.MoveInput) > walkInputThreshold) next = walkState;
         else next = idleState;
 
         PlayState(next);
@@ -98,29 +93,6 @@ public class CharacterAnimator : MonoBehaviour
         return body.linearVelocity.y - supportVy > jumpUpSpeed;
     }
 
-    /// Menekan arah ke kotak / kayu yang menempel di depan karakter
-    bool IsPushing()
-    {
-        float input = character.MoveInput;
-        if (Mathf.Abs(input) < walkInputThreshold) return false;
-        int dir = input > 0f ? 1 : -1;
-
-        int count = body.GetContacts(contacts);
-        for (int i = 0; i < count; i++)
-        {
-            ContactPoint2D c = contacts[i];
-            if (Mathf.Abs(c.normal.x) < 0.5f) continue;                 // lantai / atap
-            if ((c.point.x - body.position.x) * dir <= 0f) continue;    // bukan di depan
-
-            Rigidbody2D other = c.rigidbody == body ? c.otherRigidbody : c.rigidbody;
-            if (other == null) continue;
-
-            if (other.GetComponent<PushableBox>() != null || other.GetComponent<FallingLog>() != null)
-                return true;
-        }
-        return false;
-    }
-
     void PlayState(string stateName)
     {
         int hash = Animator.StringToHash(stateName);
@@ -128,7 +100,7 @@ public class CharacterAnimator : MonoBehaviour
 
         if (!animator.HasState(0, hash))
         {
-            Debug.LogWarning($"SheepAnimator: state \"{stateName}\" tidak ada di Animator Controller milik {animator.name}", this);
+            Debug.LogWarning($"CharacterAnimator: state \"{stateName}\" tidak ada di Animator Controller milik {animator.name}", this);
             currentHash = hash; // jangan spam warning
             return;
         }

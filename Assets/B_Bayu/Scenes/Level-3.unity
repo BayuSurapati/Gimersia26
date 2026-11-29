@@ -850,6 +850,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Charr-Besar
       objectReference: {fileID: 0}
+    - target: {fileID: 6274269522338134538, guid: ed49b1657fb52d544884bb94df6bc366, type: 3}
+      propertyPath: pushGraceTime
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6274269522338134538, guid: ed49b1657fb52d544884bb94df6bc366, type: 3}
+      propertyPath: pushCheckDistance
+      value: 0.15
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

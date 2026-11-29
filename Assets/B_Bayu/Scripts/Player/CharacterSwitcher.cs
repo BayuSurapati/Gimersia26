@@ -4,9 +4,10 @@ using UnityEngine.InputSystem;
 
 /// <summary>
 /// Mengatur karakter mana yang sedang dikontrol.
-/// Keyboard: Tab = berikutnya, 1/2/3 = pilih langsung.
+/// Keyboard: Q = sebelumnya, E = berikutnya, 1/2/3 = pilih langsung (binding diatur di asset GameControls).
 /// Gamepad : RB/R1 = berikutnya, LB/L1 = sebelumnya.
-/// Juga memindahkan target kamera dan penanda (panah) di atas karakter aktif.
+/// Juga memindahkan target kamera dan penanda (panah) di atas karakter aktif,
+/// serta membesarkan potret karakter aktif di HUD (CharacterSwitchUI).
 /// Pasang di GameObject kosong "GameManager".
 /// </summary>
 public class CharacterSwitcher : MonoBehaviour
@@ -14,6 +15,10 @@ public class CharacterSwitcher : MonoBehaviour
     [Tooltip("Urutan di sini = tombol 1, 2, 3")]
     [SerializeField] List<CharacterController> sheep = new List<CharacterController>();
     [SerializeField] CameraFollow cameraFollow;
+
+    [Header("HUD potret (opsional)")]
+    [Tooltip("Urutan potret di CharacterSwitchUI harus sama dengan urutan karakter di atas.")]
+    [SerializeField] CharacterSwitchUI switchUI;
 
     [Header("Input (dari GameControls)")]
     [SerializeField] InputActionReference nextAction;     // Player/NextCharacter
@@ -45,7 +50,11 @@ public class CharacterSwitcher : MonoBehaviour
     void Start()
     {
         if (selectionMarkerPrefab) marker = Instantiate(selectionMarkerPrefab);
-        if (sheep.Count > 0) Select(0); // menimpa "Active On Start" di tiap karakter
+        if (sheep.Count > 0)
+        {
+            Select(0); // menimpa "Active On Start" di tiap karakter
+            if (switchUI) switchUI.SetActiveInstant(0); // saat level dimulai, potret langsung besar tanpa animasi
+        }
     }
 
     void Update()
@@ -71,11 +80,19 @@ public class CharacterSwitcher : MonoBehaviour
         marker.transform.position = pos;
     }
 
+    /// <summary>
+    /// Pilih karakter ke-i. Dipanggil oleh input, dan bisa juga dari klik potret
+    /// (hubungkan CharacterSwitchUI.onPortraitClicked ke fungsi ini).
+    /// </summary>
     public void Select(int i)
     {
+        if (!enabled) return;                   // setelah DisableAll(), klik potret tidak berpengaruh
+        if (i < 0 || i >= sheep.Count) return;
+
         index = i;
         for (int k = 0; k < sheep.Count; k++) sheep[k].IsActive = (k == i);
         if (cameraFollow) cameraFollow.target = sheep[i].transform;
+        if (switchUI) switchUI.SetActive(i);
     }
 
     /// <summary>Matikan semua kontrol (dipakai saat level selesai / gagal).</summary>
